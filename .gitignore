@@ -1,0 +1,14 @@
+# Backend specific ignores
+*node_modules/
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.logs/
+logs/
+*.log
+.DS_Store
